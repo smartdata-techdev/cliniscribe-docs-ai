@@ -12,7 +12,7 @@ import { users } from "@/lib/mock-data";
 import { Plus, Eye, Pencil, Ban } from "lucide-react";
 
 export const Route = createFileRoute("/users")({
-  head: () => ({ meta: [{ title: "User Management — CliniScribe AI" }] }),
+  head: () => ({ meta: [{ title: "User Management — CliniScribe Docs AI" }] }),
   component: UsersPage,
 });
 

@@ -12,7 +12,7 @@ import {
 } from "@/components/ui/select";
 
 export const Route = createFileRoute("/settings")({
-  head: () => ({ meta: [{ title: "Settings — CliniScribe AI" }] }),
+  head: () => ({ meta: [{ title: "Settings — CliniScribe Docs AI" }] }),
   component: SettingsPage,
 });
 

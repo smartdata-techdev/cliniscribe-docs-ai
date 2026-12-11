@@ -6,7 +6,7 @@ import { Label } from "@/components/ui/label";
 import { Card } from "@/components/ui/card";
 
 export const Route = createFileRoute("/login")({
-  head: () => ({ meta: [{ title: "Sign in — CliniScribe AI" }] }),
+  head: () => ({ meta: [{ title: "Sign in — CliniScribe Docs AI" }] }),
   component: LoginPage,
 });
 

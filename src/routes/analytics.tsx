@@ -11,7 +11,7 @@ import { StatCard } from "@/components/stat-card";
 import { Activity, FileCheck2, Clock, TrendingUp } from "lucide-react";
 
 export const Route = createFileRoute("/analytics")({
-  head: () => ({ meta: [{ title: "Analytics — CliniScribe AI" }] }),
+  head: () => ({ meta: [{ title: "Analytics — CliniScribe Docs AI" }] }),
   component: AnalyticsPage,
 });
 

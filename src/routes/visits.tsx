@@ -8,7 +8,7 @@ import { patients } from "@/lib/mock-data";
 import { Sparkles, ClipboardCheck, Languages, Save, CheckCircle2 } from "lucide-react";
 
 export const Route = createFileRoute("/visits")({
-  head: () => ({ meta: [{ title: "Visits — CliniScribe AI" }] }),
+  head: () => ({ meta: [{ title: "Visits — CliniScribe Docs AI" }] }),
   component: VisitsPage,
 });
 

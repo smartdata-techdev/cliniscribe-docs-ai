@@ -15,7 +15,7 @@ import { Search } from "lucide-react";
 import { useState } from "react";
 
 export const Route = createFileRoute("/audit-logs")({
-  head: () => ({ meta: [{ title: "Audit Logs — CliniScribe AI" }] }),
+  head: () => ({ meta: [{ title: "Audit Logs — CliniScribe Docs AI" }] }),
   component: AuditPage,
 });
 

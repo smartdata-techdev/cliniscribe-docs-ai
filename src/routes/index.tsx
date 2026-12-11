@@ -40,7 +40,7 @@ import {
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Dashboard — CliniScribe AI" },
+      { title: "Dashboard — CliniScribe Docs AI" },
       { name: "description", content: "AI-assisted clinical documentation dashboard." },
     ],
   }),

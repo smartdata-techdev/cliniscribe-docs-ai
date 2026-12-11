@@ -9,7 +9,7 @@ import { AIDisclaimer } from "@/components/ai-disclaimer";
 import { Sparkles, Copy, Save, Download } from "lucide-react";
 
 export const Route = createFileRoute("/discharge")({
-  head: () => ({ meta: [{ title: "Discharge Instructions — CliniScribe AI" }] }),
+  head: () => ({ meta: [{ title: "Discharge Instructions — CliniScribe Docs AI" }] }),
   component: DischargePage,
 });
 

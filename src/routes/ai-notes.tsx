@@ -13,7 +13,7 @@ import { sampleClinicalNote } from "@/lib/mock-data";
 import { toast } from "sonner";
 
 export const Route = createFileRoute("/ai-notes")({
-  head: () => ({ meta: [{ title: "AI Clinical Notes — CliniScribe AI" }] }),
+  head: () => ({ meta: [{ title: "AI Clinical Notes — CliniScribe Docs AI" }] }),
   component: AINotesPage,
 });
 

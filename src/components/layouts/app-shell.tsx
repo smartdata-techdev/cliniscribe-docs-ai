@@ -70,7 +70,7 @@ export function AppShell({ children }: { children: ReactNode }) {
             <div className="flex-1 overflow-hidden">
               <p className="truncate text-sm font-semibold">CliniScribe</p>
               <p className="truncate text-[10px] text-sidebar-foreground/60">
-                AI Clinical Docs
+                Docs AI
               </p>
             </div>
           )}

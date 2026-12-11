@@ -8,7 +8,7 @@ import { Badge } from "@/components/ui/badge";
 import { AIDisclaimer } from "@/components/ai-disclaimer";
 
 export const Route = createFileRoute("/completeness")({
-  head: () => ({ meta: [{ title: "Documentation Checker — CliniScribe AI" }] }),
+  head: () => ({ meta: [{ title: "Documentation Checker — CliniScribe Docs AI" }] }),
   component: CompletenessPage,
 });
 
