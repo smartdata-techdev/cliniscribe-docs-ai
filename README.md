@@ -1,4 +1,4 @@
-# SmartCare AI Docs (`smartcare-ai-docs`)
+# CliniScribe AI (`cliniscribe-ai`)
 
 AI-assisted clinical documentation platform for hospitals and outpatient (OPD) workflows, designed with mandatory physician review on every AI-generated draft.
 
@@ -14,7 +14,7 @@ AI-assisted clinical documentation platform for hospitals and outpatient (OPD) w
 ## Project Structure
 
 ```text
-smartcare-ai-docs/
+cliniscribe-ai/
 ├── .env.example                 # Environment variable template
 ├── package.json                 # Dependencies and scripts
 ├── vite.config.ts               # Vite + TanStack Start + Nitro configuration

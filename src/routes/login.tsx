@@ -6,7 +6,7 @@ import { Label } from "@/components/ui/label";
 import { Card } from "@/components/ui/card";
 
 export const Route = createFileRoute("/login")({
-  head: () => ({ meta: [{ title: "Sign in — SmartCare" }] }),
+  head: () => ({ meta: [{ title: "Sign in — CliniScribe AI" }] }),
   component: LoginPage,
 });
 
@@ -18,7 +18,7 @@ function LoginPage() {
           <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-sidebar-primary text-sidebar-primary-foreground">
             <Activity className="h-5 w-5" />
           </div>
-          <span className="text-lg font-semibold">SmartCare</span>
+          <span className="text-lg font-semibold">CliniScribe</span>
         </div>
 
         <div className="relative">
@@ -39,7 +39,7 @@ function LoginPage() {
         </div>
 
         <p className="text-xs text-sidebar-foreground/50">
-          © 2026 SmartCare Health Systems
+          © 2026 CliniScribe Health Systems
         </p>
       </div>
 
@@ -49,7 +49,7 @@ function LoginPage() {
             <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-primary text-primary-foreground">
               <Activity className="h-5 w-5" />
             </div>
-            <span className="font-semibold">SmartCare</span>
+            <span className="font-semibold">CliniScribe</span>
           </div>
 
           <h2 className="text-2xl font-semibold">Welcome back</h2>
@@ -60,7 +60,7 @@ function LoginPage() {
           <form className="mt-6 space-y-4" onSubmit={(e) => e.preventDefault()}>
             <div className="space-y-2">
               <Label htmlFor="email">Email</Label>
-              <Input id="email" type="email" placeholder="doctor@hospital.com" defaultValue="sara@smartcare.io" />
+              <Input id="email" type="email" placeholder="doctor@hospital.com" defaultValue="sara@cliniscribe.ai" />
             </div>
             <div className="space-y-2">
               <div className="flex items-center justify-between">

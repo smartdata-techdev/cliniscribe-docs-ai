@@ -75,14 +75,14 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "SmartCare — AI Clinical Documentation" },
+      { title: "CliniScribe AI — Clinical Documentation" },
       { name: "description", content: "AI-assisted clinical documentation platform for hospitals and OPD workflows. Physician review required on every AI-generated draft." },
-      { name: "author", content: "SmartCare" },
-      { property: "og:title", content: "SmartCare — AI Clinical Documentation" },
+      { name: "author", content: "CliniScribe AI" },
+      { property: "og:title", content: "CliniScribe AI — Clinical Documentation" },
       { property: "og:description", content: "AI-assisted clinical documentation platform for hospitals and OPD workflows. Physician review required on every AI-generated draft." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
-      { name: "twitter:title", content: "SmartCare — AI Clinical Documentation" },
+      { name: "twitter:title", content: "CliniScribe AI — Clinical Documentation" },
       { name: "twitter:description", content: "AI-assisted clinical documentation platform for hospitals and OPD workflows. Physician review required on every AI-generated draft." },
     ],
     links: [

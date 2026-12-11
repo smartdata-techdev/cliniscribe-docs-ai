@@ -17,7 +17,7 @@ import { promptTemplates } from "@/lib/mock-data";
 import { Eye, Pencil, Plus } from "lucide-react";
 
 export const Route = createFileRoute("/prompts")({
-  head: () => ({ meta: [{ title: "Prompt Templates — SmartCare" }] }),
+  head: () => ({ meta: [{ title: "Prompt Templates — CliniScribe AI" }] }),
   component: PromptsPage,
 });
 
@@ -38,7 +38,7 @@ function PromptsPage() {
     <AppShell>
       <PageHeader
         title="Prompt Templates"
-        description="Admin-managed AI prompts used across SmartCare modules."
+        description="Admin-managed AI prompts used across CliniScribe AI modules."
         actions={<Button><Plus className="mr-2 h-4 w-4" /> New Template</Button>}
       />
 

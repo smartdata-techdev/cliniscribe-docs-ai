@@ -70,11 +70,11 @@ export const recentActivity = [
 
 export const auditLogs = [
   { id: "a1", user: "Dr. Sara Khan", role: "Doctor", action: "APPROVE_NOTE", module: "AI Notes", timestamp: "2026-06-09 09:14", status: "Success" },
-  { id: "a2", user: "admin@smartcare.io", role: "Admin", action: "UPDATE_PROMPT", module: "Prompts", timestamp: "2026-06-09 08:51", status: "Success" },
+  { id: "a2", user: "admin@cliniscribe.ai", role: "Admin", action: "UPDATE_PROMPT", module: "Prompts", timestamp: "2026-06-09 08:51", status: "Success" },
   { id: "a3", user: "Dr. James Lee", role: "Doctor", action: "GENERATE_DRAFT", module: "AI Notes", timestamp: "2026-06-09 08:30", status: "Success" },
   { id: "a4", user: "reception01", role: "Reception", action: "CREATE_PATIENT", module: "Patients", timestamp: "2026-06-09 08:12", status: "Success" },
   { id: "a5", user: "Dr. Aisha Noor", role: "Doctor", action: "EDIT_NOTE", module: "AI Notes", timestamp: "2026-06-09 07:55", status: "Success" },
-  { id: "a6", user: "manager@smartcare.io", role: "Manager", action: "EXPORT_ANALYTICS", module: "Analytics", timestamp: "2026-06-08 18:20", status: "Success" },
+  { id: "a6", user: "manager@cliniscribe.ai", role: "Manager", action: "EXPORT_ANALYTICS", module: "Analytics", timestamp: "2026-06-08 18:20", status: "Success" },
   { id: "a7", user: "Dr. Omar Salem", role: "Doctor", action: "LOGIN_FAILED", module: "Auth", timestamp: "2026-06-08 17:02", status: "Failed" },
 ];
 
@@ -86,11 +86,11 @@ export const promptTemplates = [
 ];
 
 export const users = [
-  { id: "u1", name: "Dr. Sara Khan", email: "sara@smartcare.io", role: "Doctor", status: "Active", lastLogin: "2026-06-09 09:10" },
-  { id: "u2", name: "Dr. James Lee", email: "james@smartcare.io", role: "Doctor", status: "Active", lastLogin: "2026-06-09 08:25" },
-  { id: "u3", name: "Aisha Noor", email: "aisha@smartcare.io", role: "Admin", status: "Active", lastLogin: "2026-06-08 21:14" },
-  { id: "u4", name: "Omar Salem", email: "omar@smartcare.io", role: "Manager", status: "Active", lastLogin: "2026-06-08 18:42" },
-  { id: "u5", name: "Reception Desk", email: "reception@smartcare.io", role: "Reception", status: "Disabled", lastLogin: "2026-06-01 10:00" },
+  { id: "u1", name: "Dr. Sara Khan", email: "sara@cliniscribe.ai", role: "Doctor", status: "Active", lastLogin: "2026-06-09 09:10" },
+  { id: "u2", name: "Dr. James Lee", email: "james@cliniscribe.ai", role: "Doctor", status: "Active", lastLogin: "2026-06-09 08:25" },
+  { id: "u3", name: "Aisha Noor", email: "aisha@cliniscribe.ai", role: "Admin", status: "Active", lastLogin: "2026-06-08 21:14" },
+  { id: "u4", name: "Omar Salem", email: "omar@cliniscribe.ai", role: "Manager", status: "Active", lastLogin: "2026-06-08 18:42" },
+  { id: "u5", name: "Reception Desk", email: "reception@cliniscribe.ai", role: "Reception", status: "Disabled", lastLogin: "2026-06-01 10:00" },
 ];
 
 export const sampleClinicalNote = `CHIEF COMPLAINT:

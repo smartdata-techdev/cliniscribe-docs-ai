@@ -12,7 +12,7 @@ import {
 } from "@/components/ui/select";
 
 export const Route = createFileRoute("/settings")({
-  head: () => ({ meta: [{ title: "Settings — SmartCare" }] }),
+  head: () => ({ meta: [{ title: "Settings — CliniScribe AI" }] }),
   component: SettingsPage,
 });
 
@@ -35,7 +35,7 @@ function SettingsPage() {
             <CardHeader><CardTitle className="text-base">Profile</CardTitle></CardHeader>
             <CardContent className="grid gap-4 sm:grid-cols-2">
               <Field label="Full Name" defaultValue="Dr. Sara Khan" />
-              <Field label="Email" defaultValue="sara@smartcare.io" />
+              <Field label="Email" defaultValue="sara@cliniscribe.ai" />
               <Field label="Specialty" defaultValue="Internal Medicine" />
               <Field label="License #" defaultValue="MD-2210-AE" />
               <div className="sm:col-span-2"><Button>Save Changes</Button></div>

@@ -16,7 +16,7 @@ import { patients } from "@/lib/mock-data";
 import { useState } from "react";
 
 export const Route = createFileRoute("/patients")({
-  head: () => ({ meta: [{ title: "Patients — SmartCare" }] }),
+  head: () => ({ meta: [{ title: "Patients — CliniScribe AI" }] }),
   component: PatientsPage,
 });
 
